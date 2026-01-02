@@ -1,0 +1,140 @@
+[ROW 1]
+verse_id: "15.39"
+translator: "Legge"
+source_text: "子曰：“有教无类。”"
+translated_text: "The Master said, 'In teaching there should be no distinction of classes.'"
+
+
+[ROW 2]
+verse_id: "7.25"
+translator: "Legge"
+source_text: "子曰：“二三子以我为隐乎？吾无隐乎尔。吾无行而不与二三子者，是丘也。”"
+translated_text: "The Master said, 'Do you think, my disciples, that I have any concealments? I conceal nothing from you. There is nothing which I do that is not shown to you, my disciples;-- that is my way.'"
+
+
+[ROW 3]
+verse_id: "8.9"
+translator: "Legge"
+source_text: "子曰：“民可使由之，不可使知之。”"
+translated_text: "The Master said, 'The people may be made to follow a path of action, but they may not be made to understand it.'"
+
+
+[ROW 4]
+verse_id: "15.42"
+translator: "Legge"
+source_text: "师冕见，及阶，子曰：“阶也。”及席，子曰：“席也。”皆坐，子告之曰：“某在斯，某在斯。”师冕出。子张问曰：“与师言之道与？”子曰：“然，固相师之道也。”"
+translated_text: "The music-master, Mien, having called upon him, when they came to the steps, the Master said, 'Here are the steps.' When they came to the mat for the guest to sit upon, he said, 'Here is the mat.' When all were seated, the Master informed him, saying, 'So and so is here; so and so is here.' The music master, Mien, having gone out, Tsze-chang asked, saying. 'Is it the rule to tell those things to the music master?' The Master said, 'Yes. This is certainly the rule for those who lead the blind.'"
+
+
+[ROW 5]
+verse_id: "14.31"
+translator: "Legge"
+source_text: "子贡方人。子曰：“赐也贤乎哉？夫我则不暇。”"
+translated_text: "Tsze-kung was in the habit of comparing men together. The Master said, 'Tsze must have reached a high pitch of excellence! Now, I have not leisure for this.'"
+
+
+[ROW 6]
+verse_id: "6.25"
+translator: "Legge"
+source_text: "子曰：“觚不觚，觚哉！觚哉！”"
+translated_text: "The Master said, 'A cornered vessel without corners.-- A strange cornered vessel! A strange cornered vessel!'"
+
+
+[ROW 7]
+verse_id: "16.9"
+translator: "Legge"
+source_text: "孔子曰：“君子有三戒：少之时，血气未定，戒之在色；及其壮也，血气方刚，戒之在斗；及其老也，血气既衰，戒之在得。”"
+translated_text: "Confucius said, 'There are three things which the superior man guards against. In youth, when the physical powers are not yet settled, he guards against lust. When he is strong and the physical powers are full of vigor, he guards against quarrelsomeness. When he is old, and the animal powers are decayed, he guards against covetousness.'"
+
+
+[ROW 8]
+verse_id: "17.14"
+translator: "Legge"
+source_text: "子曰：“道听而涂说，德之弃也。”"
+translated_text: "The Master said, 'To tell, as we go along, what we have heard on the way, is to cast away our virtue.'"
+
+
+[ROW 9]
+verse_id: "2.2"
+translator: "Legge"
+source_text: "子曰：“《诗》三百，一言以蔽之，曰：‘思无邪’。”"
+translated_text: "The Master said, 'In the Book of Poetry are three hundred pieces, but the design of them all may be embraced in one sentence-- Having no depraved thoughts."'"
+
+
+[ROW 10]
+verse_id: "14.29"
+translator: "Legge"
+source_text: "子曰：“君子耻其言而过其行。”"
+translated_text: "The Master said, 'The superior man is modest in his speech, but exceeds in his actions.'"
+
+
+[ROW 11]
+verse_id: "9.8"
+translator: "Legge"
+source_text: "子曰：“吾有知乎哉？无知也。有鄙夫问于我，空空如也。我叩其两端而竭焉。”"
+translated_text: "The Master said, 'Am I indeed possessed of knowledge? I am not knowing. But if a mean person, who appears quite empty-like, ask anything of me, I set it forth from one end to the other, and exhaust it.'"
+
+
+[ROW 12]
+verse_id: "13.3"
+translator: "Legge"
+source_text: "子路曰：“卫君待子而为政，子将奚先？”子曰：“必也正名乎！”子路曰：“有是哉，子之迂也！奚其正？”子曰：“野哉，由也！君子于其所不知，盖阙如也。名不正，则言不顺；言不顺，则事不成；事不成，则礼乐不兴；礼乐不兴，则刑罚不中；刑罚不中，则民无所措手足。故君子名之必可言也，言之必可行也。君子于其言，无所苟而已矣。”"
+translated_text: "Tsze-lu said, 'The ruler of Wei has been waiting for you, in order with you to administer the government. What will you consider the first thing to be done?' The Master replied, 'What is necessary is to rectify names.' 'So! indeed!' said Tsze-lu. 'You are wide of the mark! Why must there be such rectification?' The Master said, 'How uncultivated you are, Yu! A superior man, in regard to what he does not know, shows a cautious reserve. If names be not correct, language is not in accordance with the truth of things. If language be not in accordance with the truth of things, affairs cannot be carried on to success. When affairs cannot be carried on to success, proprieties and music will not flourish. When proprieties and music do not flourish, punishments will not be properly awarded. When punishments are not properly awarded, the people do not know how to move hand or foot. Therefore a superior man considers it necessary that the names he uses may be spoken appropriately, and also that what he speaks may be carried out appropriately. What the superior man requires is just that in his words there may be nothing incorrect.'"
+
+
+[ROW 13]
+verse_id: "9.6"
+translator: "Legge"
+source_text: "大宰问于子贡曰：“夫子圣者与？何其多能也？”子贡曰：“固天纵之将圣，又多能也。”子闻之，曰：“大宰知我乎！吾少也贱，故多能鄙事。君子多乎哉？不多也。”"
+translated_text: "A high officer asked Tsze-kung, saying, 'May we not say that your Master is a sage? How various is his ability!' Tsze-kung said, 'Certainly Heaven has endowed him unlimitedly. He is about a sage. And, moreover, his ability is various.' The Master heard of the conversation and said, 'Does the high officer know me? When I was young, my condition was low, and therefore I acquired my ability in many things, but they were mean matters. Must the superior man have such variety of ability? He does not need variety of ability.'"
+
+
+[ROW 14]
+verse_id: "15.8"
+translator: "Legge"
+source_text: "子曰：“可与言而不与之言，失人；不可与言而与之言，失言。知者不失人，亦不失言。”"
+translated_text: "The Master said, 'When a man may be spoken with, not to speak to him is to err in reference to the man. When a man may not be spoken with, to speak to him is to err in reference to our words. The wise err neither in regard to their man nor to their words.'"
+
+
+[ROW 15]
+verse_id: "14.5"
+translator: "Legge"
+source_text: "子曰：“有德者必有言，有言者不必有德。仁者必有勇，勇者不必有仁。”"
+translated_text: "The Master said, 'The virtuous will be sure to speak correctly, but those whose speech is good may not always be virtuous. Men of principle are sure to be bold, but those who are bold may not always be men of principle.'"
+
+
+[ROW 16]
+verse_id: "9.31"
+translator: "Legge"
+source_text: "“唐棣之华，偏其反而。岂不尔思？室是远而。”子曰：“未之思也，夫何远之有？”"
+translated_text: "'How the flowers of the aspen-plum flutter and turn! Do I not think of you? But your house is distant.' The Master said, 'It is the want of thought about it. How is it distant?'"
+
+
+[ROW 17]
+verse_id: "6.17"
+translator: "Legge"
+source_text: "子曰：“谁能出不由户？何莫由斯道也？”"
+translated_text: "The Master said, 'Who can go out but by the door? How is it that men will not walk according to these ways?'"
+
+
+[ROW 18]
+verse_id: "5.12"
+translator: "Legge"
+source_text: "宰予昼寝。子曰：“朽木不可雕也，粪土之墙不可杇也；于予与何诛？”子曰：“始吾于人也，听其言而信其行；今吾于人也，听其言而观其行。于予与改是。”"
+translated_text: "Tsai Yu being asleep during the daytime, the Master said, 'Rotten wood cannot be carved; a wall of dirty earth will not receive the trowel. This Yu!-- what is the use of my reproving him?' The Master said, 'At first, my way with men was to hear their words, and give them credit for their conduct. Now my way is to hear their words, and look at their conduct. It is from Yu that I have learned to make this change.'"
+
+
+[ROW 19]
+verse_id: "15.14"
+translator: "Legge"
+source_text: "子曰：“臧文仲其窃位者与？知柳下惠之贤而不与立也。”"
+translated_text: "The Master said, 'Was not Tsang Wan like one who had stolen his situation? He knew the virtue and talents of Hui of Liu-hsia, and yet did not procure that he should stand with him in court.'"
+
+
+[ROW 20]
+verse_id: "15.17"
+translator: "Legge"
+source_text: "子曰：“群居终日，言不及义，好行小慧，难矣哉！”"
+translated_text: "The Master said, 'When a number of people are together, for a whole day, without their conversation turning on righteousness, and when they are fond of carrying out the suggestions of a small shrewdness;-- theirs is indeed a hard case.'"
+
+
